@@ -1,0 +1,38 @@
+window {
+    margin: 0px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(61, 38, 102, 0.9);
+    color: #F8B0FF;
+    font-family: BlexMonoNerdFont;
+    font-size: 18px;
+}
+
+#input {
+    border-radius: 10px;
+    margin: 5px;
+    padding: 5px;
+    font-size: 22px;
+    background-color: rgba(61, 38, 102, 0.9);
+    color: #F8B0FF;
+    border: none;
+}
+
+
+
+#selected {
+    background-color: #F8B0FF;
+    color: #3D2666;
+}
+
+#text {
+    margin : 5px;
+    padding: 5px;
+}
+
+#outer-box {
+    margin: 1px;
+    padding: 15px;
+}
+
+
